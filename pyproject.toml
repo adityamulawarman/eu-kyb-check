@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eu-kyb-check"
+version = "0.1.0"
+description = "Free offline Python CLI for EU/UK company & VAT checksum validation (SIREN, SIRET, Brreg, ARES IČO, LEI, UK CRN, EU VAT) with optional Apify cloud KYB lookup."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.8"]
+
+[project.scripts]
+eu-kyb-check = "eu_kyb_check.cli:main"
+
+[project.urls]
+Homepage = "https://apify.com/aditya.mulawarman/eu-uk-company-registry-kyb"
+Repository = "https://github.com/adityamulawarman/eu-kyb-check"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
