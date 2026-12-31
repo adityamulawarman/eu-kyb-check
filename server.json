@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.adityamulawarman/eu-uk-company-registry-kyb",
+  "title": "UK & EU Official Company Registry KYB API",
+  "description": "Official UK & EU company KYB, VIES VAT, GLEIF LEI & new incorporations API with $0 checksum gate.",
+  "version": "0.1.0",
+  "websiteUrl": "https://apify.com/aditya.mulawarman/eu-uk-company-registry-kyb",
+  "repository": {
+    "url": "https://github.com/adityamulawarman/eu-kyb-check",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=aditya.mulawarman/eu-uk-company-registry-kyb"
+    }
+  ]
+}
