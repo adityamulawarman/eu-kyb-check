@@ -67,7 +67,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--new-companies",
         action="store_true",
-        help="Fetch daily newly incorporated EU/UK companies via Apify Actor (requires APIFY_TOKEN).",
+        help="Fetch new EU/UK incorporations via Apify Actor (requires APIFY_TOKEN).",
     )
     parser.add_argument(
         "--countries",
